@@ -8,13 +8,14 @@
 *.synctex.gz
 *.tmp
 
-docs/main.pdf
-docs/figures/_preview*
-
-docs/figures/signature.png
 
 __pycache__/
 *.pyc
 .venv/
 
 results/raw/
+
+.vscode/
+
+# paper source is kept outside this repository
+docs/
