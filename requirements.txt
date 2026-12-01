@@ -1,0 +1,6 @@
+# analysis scripts (no GPU needed)
+numpy
+matplotlib
+# GPU probes only (stage 2 and 4 readbacks)
+moderngl==5.13.0
+wgpu==0.33.0
