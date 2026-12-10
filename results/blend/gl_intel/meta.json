@@ -1,0 +1,11 @@
+{
+  "GL_VENDOR": "Intel",
+  "GL_RENDERER": "Intel(R) Arc(TM) 140T GPU (16GB)",
+  "GL_VERSION": "3.3.0 - Build 32.0.101.8132",
+  "api": "OpenGL",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.4",
+  "moderngl": "5.13.0",
+  "tex_size": 1024,
+  "samples": 1024
+}
