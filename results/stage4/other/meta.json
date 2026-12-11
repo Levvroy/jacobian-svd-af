@@ -1,0 +1,9 @@
+{
+  "GL_VENDOR": "Mesa",
+  "GL_RENDERER": "llvmpipe (LLVM 15.0.7, 256 bits)",
+  "GL_VERSION": "4.5 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "moderngl": "5.13.0",
+  "texture": "checkerboard 1024, period 8, box pyramid"
+}

@@ -1,0 +1,9 @@
+{
+  "GL_VENDOR": "NVIDIA Corporation",
+  "GL_RENDERER": "NVIDIA GeForce RTX 5050 Laptop GPU/PCIe/SSE2",
+  "GL_VERSION": "3.3.0 NVIDIA 616.92",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.4",
+  "moderngl": "5.13.0",
+  "texture": "checkerboard 1024, period 8, box pyramid"
+}
