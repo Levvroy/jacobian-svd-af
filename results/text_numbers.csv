@@ -1,0 +1,125 @@
+check,config,value,unit
+ints,intel roll0 af1,36.8,% exact integers
+ints,intel roll0 af2,39.9,% exact integers
+ints,intel roll0 af4,38.0,% exact integers
+ints,intel roll0 af8,37.5,% exact integers
+ints,intel roll0 af16,37.2,% exact integers
+ints,intel roll15 af1,36.0,% exact integers
+ints,intel roll15 af2,36.6,% exact integers
+ints,intel roll15 af4,36.1,% exact integers
+ints,intel roll15 af8,35.6,% exact integers
+ints,intel roll15 af16,35.2,% exact integers
+ints,intel roll30 af1,37.4,% exact integers
+ints,intel roll30 af2,36.2,% exact integers
+ints,intel roll30 af4,35.1,% exact integers
+ints,intel roll30 af8,34.9,% exact integers
+ints,intel roll30 af16,34.6,% exact integers
+ints,intel roll45 af1,36.1,% exact integers
+ints,intel roll45 af2,36.2,% exact integers
+ints,intel roll45 af4,35.5,% exact integers
+ints,intel roll45 af8,35.0,% exact integers
+ints,intel roll45 af16,34.7,% exact integers
+ints,nvidia roll0 af1,6.0,% exact integers
+ints,nvidia roll0 af2,4.4,% exact integers
+ints,nvidia roll0 af4,3.5,% exact integers
+ints,nvidia roll0 af8,2.8,% exact integers
+ints,nvidia roll0 af16,2.0,% exact integers
+ints,nvidia roll15 af1,5.9,% exact integers
+ints,nvidia roll15 af2,4.3,% exact integers
+ints,nvidia roll15 af4,3.2,% exact integers
+ints,nvidia roll15 af8,2.4,% exact integers
+ints,nvidia roll15 af16,1.8,% exact integers
+ints,nvidia roll30 af1,4.9,% exact integers
+ints,nvidia roll30 af2,3.7,% exact integers
+ints,nvidia roll30 af4,2.8,% exact integers
+ints,nvidia roll30 af8,2.2,% exact integers
+ints,nvidia roll30 af16,1.8,% exact integers
+ints,nvidia roll45 af1,5.1,% exact integers
+ints,nvidia roll45 af2,4.9,% exact integers
+ints,nvidia roll45 af4,3.9,% exact integers
+ints,nvidia roll45 af8,3.3,% exact integers
+ints,nvidia roll45 af16,2.9,% exact integers
+blend,intel VK->GL roll0 af1,0.0005,median |level|
+blend,intel VK->GL roll0 af2,0.0006,median |level|
+blend,intel VK->GL roll0 af4,0.0011,median |level|
+blend,intel VK->GL roll0 af8,0.0034,median |level|
+blend,intel VK->GL roll0 af16,0.0068,median |level|
+blend,intel VK->GL roll15 af1,0.0006,median |level|
+blend,intel VK->GL roll15 af2,0.0011,median |level|
+blend,intel VK->GL roll15 af4,0.0038,median |level|
+blend,intel VK->GL roll15 af8,0.0055,median |level|
+blend,intel VK->GL roll15 af16,0.0086,median |level|
+blend,intel VK->GL roll30 af1,0.0005,median |level|
+blend,intel VK->GL roll30 af2,0.0034,median |level|
+blend,intel VK->GL roll30 af4,0.0044,median |level|
+blend,intel VK->GL roll30 af8,0.0046,median |level|
+blend,intel VK->GL roll30 af16,0.0047,median |level|
+blend,intel VK->GL roll45 af1,0.0008,median |level|
+blend,intel VK->GL roll45 af2,0.0031,median |level|
+blend,intel VK->GL roll45 af4,0.0014,median |level|
+blend,intel VK->GL roll45 af8,0.0011,median |level|
+blend,intel VK->GL roll45 af16,0.0010,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll0 af1,0.0000,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll0 af2,0.0000,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll0 af4,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll0 af8,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll0 af16,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll15 af1,0.0000,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll15 af2,0.0000,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll15 af4,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll15 af8,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll15 af16,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll30 af1,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll30 af2,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll30 af4,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll30 af8,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll30 af16,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll45 af1,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll45 af2,0.0078,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll45 af4,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll45 af8,0.0039,median |level|
+port,nvidia GL vs wgpu_vulkan_nvidia roll45 af16,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll0 af1,0.0000,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll0 af2,0.0000,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll0 af4,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll0 af8,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll0 af16,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll15 af1,0.0000,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll15 af2,0.0000,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll15 af4,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll15 af8,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll15 af16,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll30 af1,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll30 af2,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll30 af4,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll30 af8,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll30 af16,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll45 af1,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll45 af2,0.0078,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll45 af4,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll45 af8,0.0039,median |level|
+port,nvidia GL vs wgpu_d3d12_nvidia roll45 af16,0.0039,median |level|
+port,intel GL vs wgpu_d3d12_intel roll0 af1,0.0005,median |level|
+port,intel GL vs wgpu_d3d12_intel roll0 af2,0.0006,median |level|
+port,intel GL vs wgpu_d3d12_intel roll0 af4,0.0011,median |level|
+port,intel GL vs wgpu_d3d12_intel roll0 af8,0.0034,median |level|
+port,intel GL vs wgpu_d3d12_intel roll0 af16,0.0068,median |level|
+port,intel GL vs wgpu_d3d12_intel roll15 af1,0.0006,median |level|
+port,intel GL vs wgpu_d3d12_intel roll15 af2,0.0011,median |level|
+port,intel GL vs wgpu_d3d12_intel roll15 af4,0.0038,median |level|
+port,intel GL vs wgpu_d3d12_intel roll15 af8,0.0055,median |level|
+port,intel GL vs wgpu_d3d12_intel roll15 af16,0.0086,median |level|
+port,intel GL vs wgpu_d3d12_intel roll30 af1,0.0005,median |level|
+port,intel GL vs wgpu_d3d12_intel roll30 af2,0.0034,median |level|
+port,intel GL vs wgpu_d3d12_intel roll30 af4,0.0044,median |level|
+port,intel GL vs wgpu_d3d12_intel roll30 af8,0.0046,median |level|
+port,intel GL vs wgpu_d3d12_intel roll30 af16,0.0047,median |level|
+port,intel GL vs wgpu_d3d12_intel roll45 af1,0.0008,median |level|
+port,intel GL vs wgpu_d3d12_intel roll45 af2,0.0031,median |level|
+port,intel GL vs wgpu_d3d12_intel roll45 af4,0.0014,median |level|
+port,intel GL vs wgpu_d3d12_intel roll45 af8,0.0011,median |level|
+port,intel GL vs wgpu_d3d12_intel roll45 af16,0.0010,median |level|
+ref,roll0 S32 vs S64,67.0,dB
+ref,roll15 S32 vs S64,73.7,dB
+ref,roll30 S32 vs S64,77.8,dB
+ref,roll45 S32 vs S64,74.0,dB
