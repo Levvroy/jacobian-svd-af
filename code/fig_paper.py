@@ -6,6 +6,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from matplotlib.colors import TwoSlopeNorm
 from scene import homography, pixel_grid, map_and_jacobian
 from svd2x2 import svd2x2
 from lod import lod_rules, valid_mask
@@ -33,7 +34,7 @@ for k, roll in enumerate(ROLLS):
     mk = lambda a: np.where(g, a, np.nan)
     i0 = ax[0, k].imshow(mk(np.log2(rsv)), vmin=0, vmax=6, cmap='viridis')
     ax[1, k].imshow(mk(np.log2(rsp)), vmin=0, vmax=6, cmap='viridis')
-    i2 = ax[2, k].imshow(mk(lsp - lsv), vmin=0, vmax=3, cmap='magma')
+    i2 = ax[2, k].imshow(mk(lsp - lsv), norm=TwoSlopeNorm(vmin=-1, vcenter=0, vmax=3), cmap='RdBu_r')
     ax[0, k].set_title(f'roll {roll}°')
     for a in ax[:, k]: a.set_xticks([]); a.set_yticks([])
 ax[0, 0].set_ylabel(r'$\log_2\rho$'); ax[1, 0].set_ylabel(r'$\log_2(P_{\max}/P_{\min})$', fontsize=6)
